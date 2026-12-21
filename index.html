@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Radar Urbano — Volta Redonda, RJ</title>
+  <meta name="description" content="Protótipo de hackathon: mapa com pontos de atenção e pontos seguros em Volta Redonda (dados fictícios).">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="aviso" role="alert">
+    <strong>Protótipo de demonstração</strong> — todos os pontos de risco são DADOS FICTÍCIOS para fins de hackathon.
+  </div>
+
+  <header class="topo">
+    <div class="marca">
+      <span class="marca-icone" aria-hidden="true"></span>
+      <h1>Radar Urbano <small>Volta Redonda, RJ</small></h1>
+    </div>
+    <div class="topo-acoes">
+      <button id="btn-guia" class="btn btn-destaque">Chegando agora?</button>
+      <button id="btn-painel" class="btn btn-painel" aria-expanded="false" aria-controls="painel">Filtros</button>
+    </div>
+  </header>
+
+  <main class="area">
+    <aside id="painel" class="painel" aria-label="Filtros do mapa">
+      <section>
+        <h2>O que mostrar</h2>
+        <div class="grupo" data-grupo="categoria">
+          <button class="chip ativo" data-valor="todos">Todos</button>
+          <button class="chip" data-valor="atencao">Pontos de Atenção</button>
+          <button class="chip" data-valor="seguro">Pontos Seguros</button>
+        </div>
+      </section>
+      <section>
+        <h2>Período</h2>
+        <div class="grupo" data-grupo="periodo">
+          <button class="chip ativo" data-valor="dia">☀️ Dia</button>
+          <button class="chip" data-valor="noite">🌙 Noite</button>
+        </div>
+        <p class="dica" id="dica-periodo">Mostrando os pontos relevantes durante o dia.</p>
+      </section>
+      <section>
+        <h2>Legenda</h2>
+        <ul class="legenda">
+          <li><span class="bolinha b-atencao"></span> Ponto de atenção</li>
+          <li><span class="bolinha b-seguro"></span> Ponto seguro / apoio</li>
+          <li><span class="bolinha b-noturno"></span> Alerta noturno (pulsa no modo Noite)</li>
+        </ul>
+      </section>
+      <p class="contagem" id="contagem"></p>
+    </aside>
+    <div id="mapa" role="application" aria-label="Mapa de Volta Redonda"></div>
+  </main>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-caixa" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <button id="fechar-modal" class="fechar" aria-label="Fechar">×</button>
+      <h2 id="modal-titulo">Chegando agora?</h2>
+      <p class="modal-sub">Quatro cuidados simples para quem está conhecendo a cidade.</p>
+      <ol class="dicas">
+        <li><strong>Planeje o trajeto antes de sair.</strong> Veja no mapa os pontos de atenção do caminho e prefira ruas movimentadas e iluminadas.</li>
+        <li><strong>Evite exibir o celular e objetos de valor</strong> em locais isolados ou pouco movimentados, principalmente à noite.</li>
+        <li><strong>Avise alguém de confiança</strong> aonde vai e a que horas pretende chegar. Compartilhe sua localização em tempo real.</li>
+        <li><strong>Prefira transporte seguro à noite.</strong> Use pontos de ônibus movimentados ou aplicativos de transporte, e confira a placa antes de entrar.</li>
+      </ol>
+      <h3>Telefones de emergência</h3>
+      <div class="emergencia">
+        <a href="tel:190"><b>190</b><span>Polícia Militar</span></a>
+        <a href="tel:192"><b>192</b><span>SAMU</span></a>
+        <a href="tel:193"><b>193</b><span>Bombeiros</span></a>
+        <a href="tel:180"><b>180</b><span>Central da Mulher</span></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="dados.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
