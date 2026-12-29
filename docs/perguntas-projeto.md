@@ -7,7 +7,7 @@ Um dia antes de o tema do hackathon ser liberado, eu — que sou do interior do 
 A solução atua na **prevenção** e na **acessibilidade à informação**. Em vez de focar apenas na reação após um incidente, o Radar Urbano ajuda estudantes, trabalhadores e visitantes a tomarem decisões mais conscientes antes de sair de casa, destacando também pontos de apoio e telefones oficiais de emergência (**190, 192, 193 e 180**). Por ser uma aplicação web estática e leve, funciona bem em celulares simples e conexões limitadas, sem exigir instalação de aplicativo.
 
 ## 3. Como Funciona
-O MVP foi construído com **HTML5, CSS3 e JavaScript puro**, utilizando **Leaflet.js** e mapas gratuitos do **OpenStreetMap**, publicado diretamente na hospedagem **HostGator** (`https://cauesilva1797296248931.0860087.meusitehostgator.com.br/`).
+O MVP foi construído com **HTML5, CSS3 e JavaScript puro**, utilizando **Leaflet.js** e mapas gratuitos do **OpenStreetMap**, publicado diretamente na hospedagem **GitHub Pages** (`https://cauee-dev.github.io/radar-urbano/`).
 
 **Funcionalidades entregues no MVP:**
 - **Transparência obrigatória:** banner visível informando que todos os pontos de risco são **dados fictícios**.
