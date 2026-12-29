@@ -3,8 +3,7 @@
 > **Hackathon de Natal Papo de Dev RJ** | Tema: **Segurança Pública**  
 > ⚠️ **Aviso:** Protótipo de demonstração. Todos os pontos de risco exibidos no mapa são **DADOS FICTÍCIOS** para fins educacionais e de hackathon. Nenhum dado pessoal ou ocorrência real é utilizado.
 
-🔗 **Aplicação publicada:** [https://cauesilva1797296248931.0860087.meusitehostgator.com.br/](https://cauesilva1797296248931.0860087.meusitehostgator.com.br/)
-
+🔗 **Aplicação publicada:** https://cauee-dev.github.io/radar-urbano/
 ---
 
 ## 🎯 O Problema
